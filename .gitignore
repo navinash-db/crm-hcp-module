@@ -1,0 +1,9 @@
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/*.db
+node_modules/
+frontend/dist/
+*.pyc
+.DS_Store
+setup-crm-v2.ps1
